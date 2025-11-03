@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: #ececec;
+}
+
+@layer base {
+  @font-face {
+    font-family: "PPObjectSans";
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+    src: url("/fonts/PPObjectSans-Regular.otf") format("opentype");
+  }
+  @font-face {
+    font-family: "PPObjectSans";
+    font-style: medium;
+    font-weight: 200;
+    font-display: swap;
+    src: url("/fonts/PPObjectSans-Medium.otf") format("opentype");
+  }
+  @font-face {
+    font-family: "PPObjectSans";
+    font-style: bold;
+    font-weight: 300;
+    font-display: swap;
+    src: url("/fonts/PPObjectSans-Bold.otf") format("opentype");
+  }
+  @font-face {
+    font-family: "PPObjectSans";
+    font-style: black;
+    font-weight: 300;
+    font-display: swap;
+    src: url("/fonts/PPObjectSans-Heavy.otf") format("opentype");
+  }
+}
+
+@theme {
+  --font-stupid: "PPObjectSans", sans-serif;
+}
